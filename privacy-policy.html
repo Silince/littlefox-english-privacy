@@ -16,9 +16,10 @@ ul { margin: 0.5rem 0; padding-left: 1.5rem; }
 <h1>Privacy Policy</h1>
 <p>Effective date: August 2026</p>
 <p>LittleFox English ("we", "us") is an educational English-vocabulary app designed for children. The app works primarily offline; the only network communication is for verifying in-app purchases through Google Play and, if enabled, uploading anonymous crash reports. This policy explains what data we do and do not collect.</p>
+<p>On first launch, the app presents this privacy policy before any feature is usable, and asks you (the guardian) to read and agree before continuing. On the same screen you may choose whether to enable anonymous crash reporting; this choice can be changed at any time later in the Parent Center. If you decline this policy, the app exits without collecting any data.</p>
 
 <h2>Data We Collect</h2>
-<p>We do NOT collect, store, or transmit any personal information from children or their guardians. Specifically, we do not collect:</p>
+<p>Other than the "anonymous crash reports" described below and data Google itself processes as part of the Google Play purchase flow, we do NOT collect, store, or transmit any personal information from children or their guardians. Specifically, we do not collect:</p>
 <ul>
 <li>Names, email addresses, or phone numbers</li>
 <li>Device identifiers or advertising identifiers</li>
@@ -64,8 +65,8 @@ ul { margin: 0.5rem 0; padding-left: 1.5rem; }
 <h2>Third-Party Services</h2>
 <p>This app uses the following third-party services:</p>
 <p><strong>Google Play Billing</strong> - Used to verify in-app purchases. Google Play may collect transaction identifiers and device information as part of the purchase flow. This data is governed by <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>. We receive only a purchase token that we use to verify the entitlement; we do not receive payment card details.</p>
-<p><strong>Firebase Crashlytics</strong> <em>(optional, activated only when the app is built with Firebase configuration)</em> - Used to collect anonymous crash reports when the app unexpectedly stops. Reports include: app version, device model, OS version, and a stack trace. No personal information, account identifiers, or advertising identifiers are included. Crash data is governed by <a href="https://firebase.google.com/support/privacy">Firebase Privacy Policy</a>.</p>
-<p><strong>Bugly</strong> <em>(optional, activated only when a Bugly App ID is configured)</em> - A Tencent crash-reporting service used for the China market. Reports include: app version, device model, OS version, and a stack trace. No personal information is included. Crash data is governed by <a href="https://bugly.qq.com/v2/contract">Bugly's Privacy Policy</a>.</p>
+<p><strong>Firebase Crashlytics</strong> <em>(optional, activated only when the app is built with Firebase configuration)</em> - Used to collect anonymous crash reports when the app unexpectedly stops. <strong>Enabled only after you explicitly opt in on the first-launch consent screen or in the Parent Center.</strong> Reports include: app version, device model, OS version, and a stack trace. No personal information, account identifiers, or advertising identifiers are included. Crash data is governed by <a href="https://firebase.google.com/support/privacy">Firebase Privacy Policy</a>.</p>
+<p><strong>Bugly</strong> <em>(optional, activated only when a Bugly App ID is configured)</em> - A Tencent crash-reporting service used for the China market. <strong>Enabled only after you explicitly opt in on the first-launch consent screen or in the Parent Center.</strong> Reports include: app version, device model, OS version, and a stack trace. No personal information is included. Crash data is governed by <a href="https://bugly.qq.com/v2/contract">Bugly's Privacy Policy</a>.</p>
 <p>If neither Firebase nor Bugly is configured, the app falls back to local-only crash logging (written to the device logcat) and no crash data leaves the device.</p>
 
 <h2>Your Choices</h2>
@@ -73,7 +74,7 @@ ul { margin: 0.5rem 0; padding-left: 1.5rem; }
 <li>You can clear all locally stored data at any time by uninstalling the app.</li>
 <li>You can disable notifications in the app's Settings (behind the parental gate).</li>
 <li>You can restore a previous purchase via Profile &gt; Restore Purchase (behind the parental gate).</li>
-<li>Crash reporting can be disabled by the app maintainer at build time (by not configuring Firebase/Bugly credentials); there is no in-app toggle for crash reporting because the reports are anonymous and cannot be traced to a user.</li>
+<li>Crash reporting: can be enabled on the first-launch consent screen and toggled at any time in Parent Center &gt; Anonymous Crash Reports (turning it off takes effect immediately; no further crash data is uploaded).</li>
 </ul>
 
 <h2>Data Retention</h2>
